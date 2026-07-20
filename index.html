@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — To Be Free</title>
+<style>
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #1c1c1e;
+    background: #f5f5f7;
+  }
+  .lang-switch {
+    text-align: right;
+    margin-bottom: 16px;
+    font-size: 14px;
+  }
+  .lang-switch a {
+    color: #007aff;
+    text-decoration: none;
+  }
+  h1 { font-size: 28px; margin-top: 32px; }
+  h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #d1d1d6; padding-bottom: 6px; }
+  h3 { font-size: 17px; margin-top: 20px; }
+  .meta { color: #6e6e73; font-size: 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  code {
+    background: #e5e5ea;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.92em;
+  }
+  a { color: #007aff; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch"><a href="ko.html">한국어 →</a></div>
+
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>App:</strong> To Be Free<br>
+<strong>Effective date:</strong> 2026-07-19<br>
+<strong>Contact:</strong> tigerjkms@gmail.com</p>
+
+<p>This Privacy Policy explains what information the <strong>To Be Free</strong> mobile application ("the App", "we", "our") collects, how we use it, and what choices you have. By using the App, you agree to the practices described below.</p>
+
+<h2>1. Information we collect</h2>
+
+<h3>1.1 Precise location (GPS)</h3>
+<ul>
+  <li><strong>What:</strong> Your device's latitude and longitude while you use the App.</li>
+  <li><strong>Why:</strong> The core gameplay is revealing a fog-of-war map at your current physical location.</li>
+  <li><strong>When:</strong> Only while you have granted location permission and the App is in use. If you enable background tracking (off by default), the App can also receive your location while it's not on screen.</li>
+  <li><strong>Where it goes:</strong> Stored locally on your device. If you sign in with Apple, anonymized progress (the "revealed area" bitmap) can be backed up to Firebase Cloud Storage if you tap "Sync to Cloud" in Settings. We do <strong>not</strong> transmit raw coordinates to our servers.</li>
+</ul>
+
+<h3>1.2 Nickname</h3>
+<ul>
+  <li><strong>What:</strong> A nickname you choose during sign-up (2–16 characters, your choice).</li>
+  <li><strong>Why:</strong> Displayed on the global leaderboard so other players can see who's exploring.</li>
+  <li><strong>Where it goes:</strong> Firebase Realtime Database (Google).</li>
+</ul>
+
+<h3>1.3 Apple Sign In data</h3>
+<ul>
+  <li><strong>What:</strong> A stable identifier ("Firebase User ID") tied to your Apple ID, generated when you tap "Sign in with Apple". Apple can optionally share your name; if you choose to share it, we don't store it.</li>
+  <li><strong>Why:</strong> Required to associate your nickname, leaderboard score, and cloud backup with you across devices.</li>
+  <li><strong>Where it goes:</strong> Firebase Authentication (Google).</li>
+</ul>
+
+<h3>1.4 Exploration progress (fog-of-war data)</h3>
+<ul>
+  <li><strong>What:</strong> A set of small PNG images that represent which parts of the map you've revealed.</li>
+  <li><strong>Why:</strong> So your progress persists across sessions and (if you sign in) across devices.</li>
+  <li><strong>Where it goes:</strong> Stored locally. If you opt in via "Sync to Cloud", uploaded to Firebase Cloud Storage (private to your account).</li>
+</ul>
+
+<h3>1.5 Advertising identifiers (AdMob)</h3>
+<ul>
+  <li><strong>What:</strong> A device identifier used for ad delivery and frequency capping, plus basic ad interaction data (impressions, clicks).</li>
+  <li><strong>Why:</strong> Google AdMob shows banner and rewarded ads inside the App to support the free version.</li>
+  <li><strong>Tracking:</strong> The App does <strong>not</strong> request App Tracking Transparency permission and does <strong>not</strong> access Apple's Identifier for Advertisers (IDFA). Ads are therefore <strong>non-personalized</strong> — they are not targeted using your activity in other companies' apps or websites.</li>
+  <li><strong>Where it goes:</strong> Google AdMob.</li>
+</ul>
+
+<h2>2. Third-party services</h2>
+<p>The App uses the following Google services. Their own privacy practices apply:</p>
+<ul>
+  <li><strong>Firebase Authentication</strong> — sign-in.</li>
+  <li><strong>Firebase Realtime Database</strong> — nicknames and leaderboard scores.</li>
+  <li><strong>Firebase Cloud Storage</strong> — optional fog progress backup.</li>
+  <li><strong>Firebase Analytics</strong> — aggregated, non-personalized usage statistics (e.g. how many users open the App, which difficulty is chosen) used to improve the App.</li>
+  <li><strong>Google AdMob</strong> — advertising. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+</ul>
+
+<h2>3. How we use the information</h2>
+<ul>
+  <li>Provide the core gameplay (revealing the map at your location).</li>
+  <li>Sync your progress across devices when you sign in.</li>
+  <li>Display the global leaderboard.</li>
+  <li>Show ads that support the free version of the App.</li>
+  <li>Improve app stability via Apple's standard crash diagnostics.</li>
+</ul>
+<p>We do <strong>not</strong> sell your personal information to third parties.</p>
+
+<h2>4. Your choices</h2>
+<ul>
+  <li><strong>Location permission</strong> — you can grant, restrict, or revoke at any time in iOS Settings → Privacy &amp; Security → Location Services.</li>
+  <li><strong>Background tracking</strong> — toggle in the App's Settings screen (off by default).</li>
+  <li><strong>Ad personalization</strong> — no action needed. The App never asks to track you and never reads your IDFA, so the ads you see are already non-personalized.</li>
+  <li><strong>Account and cloud data</strong> — sign out in Settings to stop syncing. To delete your account and all associated data (nickname, leaderboard score, cloud-synced fog), email us at <a href="mailto:tigerjkms@gmail.com">tigerjkms@gmail.com</a> with your nickname and we'll remove it within 14 days.</li>
+  <li><strong>Local data</strong> — uninstalling the App removes all on-device data.</li>
+</ul>
+
+<h2>5. Data retention</h2>
+<ul>
+  <li>Local data: kept until you uninstall the App.</li>
+  <li>Cloud data (when signed in): kept while your account exists. Removed within 14 days of an account-deletion request.</li>
+  <li>AdMob data: governed by Google's retention policies.</li>
+</ul>
+
+<h2>6. Children's privacy</h2>
+<p>The App is rated 4+ but is not specifically directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please email us.</p>
+
+<h2>7. International data transfers</h2>
+<p>Firebase and AdMob are operated by Google and may process data on servers located in the United States and other countries. By using the App you consent to this transfer.</p>
+
+<h2>8. Security</h2>
+<p>We use Firebase's built-in security rules to ensure that only you can write to your own user record, leaderboard entry, and cloud fog backup. All data is transmitted over HTTPS.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If we make material changes to this policy we will update the "Effective date" above and, where appropriate, notify users in the App.</p>
+
+<h2>10. Contact</h2>
+<p>Questions or requests: <a href="mailto:tigerjkms@gmail.com">tigerjkms@gmail.com</a></p>
+
+</body>
+</html>
